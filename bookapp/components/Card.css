@@ -1,0 +1,9 @@
+.card-img-top {
+  width: 100%;        /* make image take full card width */
+  max-width: 300px;   /* limit width */
+  height: 300px;      /* fixed height */
+  object-fit: contain; /* show full image without cropping */
+  display: block;
+  margin: 0 auto;      /* center horizontally */
+  border-radius: 8px;
+}
